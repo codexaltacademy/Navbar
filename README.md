@@ -1,2 +1,2 @@
 # Navbar
-Built Glassmorphism responsive navbar using htl,css and javascript
+Built Glassmorphism responsive navbar using html,css and javascript
